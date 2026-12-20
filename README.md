@@ -1,5 +1,6 @@
 <p align="center">
-  <strong><h1>VidyaCore AI</h1></strong>
+  <img src="https://github.com/Pavanateja2007-aiml/Vidya-Core-AI/raw/main/image.png" alt="VidyaCore AI Logo" width="220" />
+  <h1>VidyaCore AI</h1>
   <em><h3>Building Intelligence from Foundations.</h3></em>
 </p>
 
@@ -176,6 +177,7 @@ Every concept follows a structured learning approach:
 *The focus is on understanding concepts deeply rather than simply completing topics.*
 
 ---
+
 ## Learning Progress
 
 - [ ] AI and Machine Learning Fundamentals
